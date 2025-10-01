@@ -1,0 +1,1 @@
+select * from Quant_Vendas

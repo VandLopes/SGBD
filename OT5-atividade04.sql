@@ -1,0 +1,1 @@
+select * from produtos_nao_vendidos

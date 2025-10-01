@@ -1,0 +1,1 @@
+select * from data_venda_com_descricao
